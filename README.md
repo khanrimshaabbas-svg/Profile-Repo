@@ -130,10 +130,23 @@
 
 ###
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khanrimshaabbas-svg/khanrimshaabbas-svg/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khanrimshaabbas-svg/khanrimshaabbas-svg/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/khanrimshaabbas-svg/khanrimshaabbas-svg/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+<h3 align="center">👾 Galaga Contribution Graph</h3>
 
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/khanrimshaabbas-svg/Profile-Repo/pacman-output/galaga-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/khanrimshaabbas-svg/Profile-Repo/pacman-output/galaga-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/khanrimshaabbas-svg/Profile-Repo/pacman-output/galaga-contribution-graph.svg"
+      alt="Galaga Contribution Graph"
+      width="100%"
+    />
+  </picture>
+</p>
 ###
